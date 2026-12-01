@@ -1,0 +1,7 @@
+# Speech recognition and translation (needs an NVIDIA GPU; see README.md)
+faster-whisper
+numpy
+# YouTube and other web-page links (also needs Deno; see README.md)
+yt-dlp[default]
+# Optional: marking changes of speaker (brings PyTorch; see README.md)
+speechbrain
