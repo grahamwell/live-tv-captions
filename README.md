@@ -115,6 +115,7 @@ python live_subs.py --help
 
 ## Limitations
 
+- Captions are in English only for the time being.
 - Captions are only as good as Whisper's translation: very good for clear speech in major languages, weaker with crosstalk, loud music, dialects and code-switching (e.g. between Ukrainian and Russian). Arabic dialects and Chinese are noticeably weaker than European languages.
 - Channel changes take the delay plus tuning time (plus dish movement for satellite).
 - Encrypted (DRM) streams, as used by paid services and most catch-up players, can't be played.
